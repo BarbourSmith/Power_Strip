@@ -2,3 +2,7 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
+|KeBen heavy duty power strip surge protector, individual switches, 6 ft, 15 A|1|$24.99|[Amazon](https://www.amazon.com/dp/B0G8J8RVSD?tag=maslowcnc01-20)|
+|Total: |1|$24.99| |
+
+_Amazon links in this list are affiliate links to fund development_
