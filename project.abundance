@@ -1723,8 +1723,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 10,
-                      "currentEquation": "10"
+                      "ioValue": 10
                     }
                   ]
                 },
@@ -2791,8 +2790,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 10,
-                  "currentEquation": "10"
+                  "ioValue": 10
                 }
               ]
             },
@@ -3468,8 +3466,7 @@
               "ioValues": [
                 {
                   "name": "diameter",
-                  "ioValue": 10,
-                  "currentEquation": "10"
+                  "ioValue": 10
                 }
               ]
             },
